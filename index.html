@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hemant Prajapat's portfolio of AI, web development, and product projects. B.Tech student at JIET.">
+  <meta name="theme-color" content="#0d100e">
+  <title>Hemant Prajapat — AI, Web & Product</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="portfolio.js" defer></script>
+  <script src="build-motion.js?v=4" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Hemant Prajapat, home">
+        <span class="brand-mark" aria-hidden="true">HP</span>
+        <span>Hemant Prajapat</span>
+      </a>
+      <div class="header-controls">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#skills">Toolkit</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="replay-button" type="button" hidden>
+          <span class="replay-icon" aria-hidden="true"></span>
+          <span class="replay-label">Replay build</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-intro" data-build="type"><span aria-hidden="true"></span> B.Tech student at JIET</p>
+        <h1 id="hero-title" data-build="type">Hemant <em>Prajapat</em></h1>
+        <p class="hero-description" data-build="type">I build for the web, experiment with AI, and turn ideas into prototypes.</p>
+        <div class="hero-actions" data-build="links">
+          <a class="button button-primary" href="#work">Explore my work <span class="arrow arrow-se" aria-hidden="true"></span></a>
+          <a class="button button-secondary" href="https://github.com/HemantPrajapat25" target="_blank" rel="noopener">GitHub <span class="arrow arrow-ne" aria-hidden="true"></span></a>
+        </div>
+      </div>
+      <figure class="profile" data-build="image">
+        <div class="profile-stage">
+          <div class="profile-grid" aria-hidden="true"></div>
+          <div class="profile-orbit orbit-outer" aria-hidden="true"></div>
+          <div class="profile-orbit orbit-inner" aria-hidden="true"></div>
+          <div class="profile-media">
+            <img src="assets/hemant-portrait.webp" alt="Hemant Prajapat smiling in front of a brick wall" width="900" height="900" decoding="async" fetchpriority="high">
+          </div>
+          <div class="profile-cross profile-cross-top" aria-hidden="true"></div>
+          <div class="profile-cross profile-cross-bottom" aria-hidden="true"></div>
+          <span class="profile-hint" aria-hidden="true">Move to tilt</span>
+        </div>
+        <figcaption><span>Developer · AI enthusiast</span><span>JIET · 2024–2028</span></figcaption>
+      </figure>
+      <div class="hero-footer">
+        <a class="scroll-prompt" href="#about"><span class="arrow arrow-down" aria-hidden="true"></span> Scroll to explore</a>
+        <div class="build-status" hidden>
+          <span>Assembling portfolio</span>
+          <span class="build-meter" aria-hidden="true"><span></span></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="shell about-section section" aria-labelledby="about-title">
+      <div class="about-copy">
+        <h2 id="about-title" data-build="type">Behind the <em>builds</em></h2>
+        <p class="about-lead" data-build="type">I’m pursuing a B.Tech at JIET, with an expected graduation in 2028. I’m interested in how AI, software development, and design come together to solve practical problems.</p>
+        <p data-build="type">I’ve explored ideas in education, student productivity, and regional-language voice interfaces. I’m drawn to the early stages of building a product, when you can prototype an idea and see how it works.</p>
+      </div>
+      <div class="timeline">
+        <h3 data-build="type">Education &amp; competitions</h3>
+        <ul>
+          <li data-build="layout"><span class="timeline-year">2024–2028</span><div><strong>Bachelor of Technology</strong><span>JIET</span></div></li>
+          <li data-build="layout"><span class="timeline-year">2026</span><div><strong>GenAI Curriculum &amp; UI Design Championship</strong><span>SIN School of AI · Team The Thinkers</span></div></li>
+          <li data-build="layout"><span class="timeline-year">Dec 2024</span><div><strong>iSTART LaunchPad Challenge</strong><span>Team Focusify</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="work" class="shell work-section section" aria-labelledby="work-title">
+      <div class="section-heading work-heading" data-build="type">
+        <div>
+          <h2 id="work-title">Selected <em>work.</em></h2>
+          <p>Projects in AI, web development, and product design.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web &amp; data</button>
+          <button type="button" data-filter="concept" aria-pressed="false">Concepts</button>
+        </div>
+      </div>
+      <p id="result-count" class="sr-only" role="status"></p>
+      <div id="project-grid" class="project-grid"></div>
+      <noscript><p>Explore my projects on <a href="https://github.com/HemantPrajapat25">GitHub</a>.</p></noscript>
+    </section>
+
+    <section id="skills" class="shell skills-section section" aria-labelledby="skills-title">
+      <div class="section-heading" data-build="type">
+        <h2 id="skills-title">What I <em>build with</em></h2>
+        <p>Tools and concepts I’ve used in projects or explored while learning.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card" data-build="layout">
+          <h3>Programming</h3>
+          <ul class="tags"><li>C</li><li>Java</li><li>Python</li><li>JavaScript</li><li>DSA</li><li>OOP</li></ul>
+        </article>
+        <article class="skill-card" data-build="layout">
+          <h3>Web &amp; interface design</h3>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>React</li><li>Next.js</li><li>Figma</li></ul>
+        </article>
+        <article class="skill-card" data-build="layout">
+          <h3>AI &amp; machine learning</h3>
+          <ul class="tags"><li>ML fundamentals</li><li>LangChain</li><li>Hugging Face</li><li>OpenRouter</li><li>ChromaDB</li></ul>
+        </article>
+        <article class="skill-card" data-build="layout">
+          <h3>Data &amp; development</h3>
+          <ul class="tags"><li>Supabase</li><li>PostgreSQL</li><li>Streamlit</li><li>Android Studio</li><li>Room</li><li>GitHub</li><li>VS Code</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="shell contact-section section" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div class="contact-signature" data-build="image" aria-hidden="true">
+          <span>HP</span>
+          <canvas></canvas>
+        </div>
+        <div class="contact-copy" data-build="type">
+          <h2 id="contact-title">Let’s build <em>something</em></h2>
+          <p>Have an idea, a project, or an opportunity to collaborate? I’d love to hear from you.</p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="https://www.linkedin.com/in/hemant-prajapat-164a772b/" target="_blank" rel="noopener">Connect on LinkedIn <span class="arrow arrow-ne" aria-hidden="true"></span></a>
+            <a class="button button-secondary" href="https://github.com/HemantPrajapat25" target="_blank" rel="noopener">Find me on GitHub <span class="arrow arrow-ne" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell site-footer">
+    <span>© 2026 Hemant Prajapat</span>
+    <a href="#top">Back to top <span class="arrow arrow-up" aria-hidden="true"></span></a>
+  </footer>
+
+  <template id="project-template">
+    <article class="project-card">
+      <div class="project-art" data-build="image" aria-hidden="true"></div>
+      <div class="project-info" data-build="type">
+        <div class="project-meta"><span class="project-category"></span><span class="project-status"></span></div>
+        <h3></h3>
+        <p class="project-summary"></p>
+        <div class="project-actions">
+          <button class="details-button" type="button">Project details <span class="arrow" aria-hidden="true"></span></button>
+          <a class="project-link" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-content">
+      <button class="close-dialog" type="button" aria-label="Close project details" autofocus>×</button>
+      <p class="dialog-meta"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-summary"></p>
+      <div class="dialog-notes">
+        <h3>Project overview</h3>
+        <ul></ul>
+      </div>
+      <a class="button button-primary dialog-link" target="_blank" rel="noopener"></a>
+    </div>
+  </dialog>
+</body>
+</html>

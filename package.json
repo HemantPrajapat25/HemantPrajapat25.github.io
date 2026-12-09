@@ -1,0 +1,16 @@
+{
+  "name": "hemant-prajapat-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild hero-3d.js --bundle --minify --format=esm --legal-comments=linked --outfile=assets/hero-3d.bundle.js",
+    "start": "npm run build -- --servedir=. --serve=127.0.0.1:3000"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
