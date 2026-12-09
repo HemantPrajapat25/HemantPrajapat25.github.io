@@ -1,0 +1,4 @@
+{
+  "buildCommand": "npm run build && rm -rf dist && mkdir -p dist && cp index.html styles.css portfolio.js build-motion.js dist/ && cp -R assets dist/assets",
+  "outputDirectory": "dist"
+}
